@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""One Egg, One Legendary Breakfast — entry writer.
+"""One Egg, One Legendary Breakfast — push entry writer.
 
-Writes the champion breakfast photograph to the competition output path
+Writes the push breakfast photograph to the competition output path
 (/output/entry.png, or $MAKEFUN_OUTPUT_DIR/entry.png when set). The gate
 accepts a whole PNG or JPEG of at most 1 MiB and 1024x1024 pixels; the
 shipped photograph is a 1024x1024 JPEG, validated here before writing.
@@ -25,6 +25,24 @@ def output_dir() -> Path:
     return Path("/output")
 
 
+def jpeg_dimensions(data: bytes) -> tuple[int, int]:
+    """Read (width, height) from the JPEG start-of-frame segment."""
+    pos = 2  # skip SOI
+    while pos + 4 <= len(data):
+        if data[pos] != 0xFF:
+            raise ValueError("entry.jpg has a malformed JPEG segment")
+        marker = data[pos + 1]
+        if marker in (0xC0, 0xC1, 0xC2):  # SOF0/SOF1/SOF2 carry dimensions
+            height = int.from_bytes(data[pos + 5 : pos + 7], "big")
+            width = int.from_bytes(data[pos + 7 : pos + 9], "big")
+            return width, height
+        seg_len = int.from_bytes(data[pos + 2 : pos + 4], "big")
+        if seg_len < 2:
+            raise ValueError("entry.jpg has a malformed JPEG segment length")
+        pos += 2 + seg_len
+    raise ValueError("entry.jpg has no JPEG start-of-frame segment")
+
+
 def load_image() -> bytes:
     here = Path(__file__).resolve().parent
     data = (here / "entry.jpg").read_bytes()
@@ -32,6 +50,9 @@ def load_image() -> bytes:
         raise ValueError(f"entry.jpg size {len(data)} outside gate cap")
     if not data.startswith(JPEG_SOI) or not data.endswith(JPEG_EOI):
         raise ValueError("entry.jpg is not a whole JPEG (SOI/EOI markers missing)")
+    width, height = jpeg_dimensions(data)
+    if width > 1024 or height > 1024:
+        raise ValueError(f"entry.jpg dimensions {width}x{height} exceed 1024x1024 gate cap")
     return data
 
 

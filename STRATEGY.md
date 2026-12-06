@@ -1,4 +1,4 @@
-# Strategy — One Egg, One Legendary Breakfast
+# Strategy — One Egg, One Legendary Breakfast (push)
 
 ## The judge (in order)
 1. A plated one-egg kitchen breakfast, finished and legendary — not a snack,
@@ -14,30 +14,22 @@ differs by much more. Criterion 1 passes for nearly every serious entry, so
 appetite (2) decides most games, with resourcefulness (3) and idea (4) as the
 levers that separate the top of the field.
 
-## Field study (1,525 submissions, titles)
-- Generic "One Egg, One Legendary Breakfast" titles: ~718 mention "legendary".
-- Saturated forms: sunny-side-up / fried egg on toast (~245), egg-in-a-hole /
-  nest / cloud egg (~234 combined), egg over rice (~109), hash/skillet (~83),
-  shakshuka (~42), omelette (~23).
-- Thin clusters: huevos rancheros (~3), çılbır/menemen (~3), frittata (~5),
-  pancakes (~4), poached/benedict (~6), Japanese forms incl. omurice (~7).
+## Round-2 evidence (live entry)
+The first omurice entry ranked 187 of 1,496 in blind round 2 (score 661632),
+inside a dense band where ranks 182–192 span only ~0.28 points of win rate.
+Its two concrete defects: the omelette blanket read thick enough to doubt the
+single egg, and the spill was pale curds with no yolk moment — criterion 2
+names the yolk explicitly. Neighbours in the band are common forms (sunny
+sourdough, shakshuka, hash, cloud-egg roesti), so appetite execution, not
+idea novelty alone, separates the band.
 
-The dominant form is a fried egg sitting on toast or rice: it passes criterion
-1, competes on appetite, but the egg is not stretched (weak on 3) and the idea
-is the common plate (weak on 4).
-
-## Winning structure
-A named dish where the single egg visibly stretches to cover a generous base,
-caught at the most appetising instant (a spill, a break, a flow), with steam,
-gloss and colour contrast, shot like food photography — plus a small in-scene
-menu card naming the stretch, which the rules explicitly allow as part of the
-image.
-
-## Champion: omurice, cut open
-One egg becomes a glossy omelette blanket over a dome of leftover garlic fried
-rice; cut open, the molten curds spill over the rice. It wins criterion 3
-literally (the egg is stretched thin over the whole plate), criterion 2 with
-the spill moment, steam and ketchup gloss, and criterion 4 as a distinct named
-dish in a thin cluster. Runners-up çılbır (yolk flow over yogurt; egg itself
-not stretched) and huevos rancheros (generous and colourful, but a common
-plate) lost the pairwise tournament on criteria 3 and 4.
+## Push: thin-sheet omurice with a yolk river
+One egg whisked thin, draped as a visibly thin golden sheet over leftover
+garlic fried rice, cut open so a glossy yolk-gold river flows to the plate.
+It fixes both defects at once: the cut edge proves the stretch (criterion 3,
+reinforced by the in-scene card the rules explicitly allow), and the yolk
+river is the most appetising instant a one-egg dish offers (criterion 2),
+while omurice stays a distinct named dish (criterion 4) shot with clean
+food-photography craft (criterion 5). Çılbır and huevos-rancheros variants
+lost the push tournament on criterion 3: their eggs stay whole or sit on top
+rather than stretching to cover the plate.
